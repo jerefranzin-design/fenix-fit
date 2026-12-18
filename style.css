@@ -70,8 +70,6 @@ a { color: inherit; text-decoration: none; }
 /* Hero */
 .hero { position: relative; min-height: 100svh; display: flex; align-items: center; padding: calc(var(--nav) + 20px) 0 70px; overflow: hidden; text-align: center; }
 .embers { position: absolute; inset: 0; width: 100%; height: 100%; }
-.hero__heat { position: absolute; left: 50%; bottom: -35%; width: 1300px; height: 900px; transform: translateX(-50%); background: radial-gradient(ellipse at center, rgba(255, 77, 18, .22) 0%, transparent 60%); filter: blur(20px); animation: heat 5s ease-in-out infinite; pointer-events: none; }
-@keyframes heat { 50% { opacity: .7; transform: translateX(-50%) scale(1.06, 1.12); } }
 .hero__in { position: relative; display: flex; flex-direction: column; align-items: center; }
 
 .phoenix { position: relative; width: min(300px, 62vw); aspect-ratio: 1; margin-bottom: 8px; }
@@ -83,8 +81,8 @@ a { color: inherit; text-decoration: none; }
 .phoenix__glow { filter: blur(26px); opacity: 0; }
 .phoenix__glow path { fill: var(--f2); }
 .is-ready .phoenix__glow { animation: glow 1.2s ease 2.1s forwards, pulse 4s ease-in-out 3.3s infinite; }
-@keyframes glow { to { opacity: .75; } }
-@keyframes pulse { 50% { opacity: .4; transform: scale(1.04); } }
+@keyframes glow { to { opacity: .3; } }
+@keyframes pulse { 50% { opacity: .18; } }
 .phoenix { animation: hover 7s ease-in-out infinite; }
 @keyframes hover { 50% { transform: translateY(-10px); } }
 
