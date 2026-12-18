@@ -99,7 +99,7 @@
       sway: Math.random() * Math.PI * 2,
       life: 0,
       max: Math.random() * 400 + 260,
-      hue: Math.random() * 40 + 10,
+      hue: Math.random() * 10 + 12,
     });
     const size = () => {
       W = cv.offsetWidth; H = cv.offsetHeight;
